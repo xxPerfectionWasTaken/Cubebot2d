@@ -1,0 +1,32 @@
+export const GAME_CONFIG = {
+  initialSpeed: 5,
+  maxSpeed: 14,
+  gravity: 0.65,
+  jumpForce: -14,
+  groundY: 260,
+  startLives: 3,
+  playerW: 36,
+  playerH: 48,
+  colors: {
+    sky1: '#0f0c29',
+    sky2: '#302b63',
+    sky3: '#24243e',
+    ground: '#1e1b4b',
+    groundLine: '#4c1d95',
+    player: '#a78bfa',
+    playerAccent: '#7c3aed',
+  },
+  obstacleTypes: [
+    { type: 'cactus', w: 28, h: 52, color: '#4ade80', accent: '#16a34a' },
+    { type: 'rock', w: 40, h: 36, color: '#94a3b8', accent: '#475569' },
+    { type: 'spike', w: 32, h: 40, color: '#f87171', accent: '#dc2626' },
+    { type: 'tall', w: 22, h: 68, color: '#fb923c', accent: '#ea580c' },
+    { type: 'wide', w: 58, h: 28, color: '#60a5fa', accent: '#2563eb' },
+    { type: 'flying', w: 36, h: 30, color: '#e879f9', accent: '#a21caf', flying: true, flyH: 100 },
+  ],
+  powerUpTypes: [
+    { type: 'shield', color: '#38bdf8', emoji: '🛡️', label: 'Shield' },
+    { type: 'x2', color: '#fbbf24', emoji: '✖️', label: 'x2 Score' },
+    { type: 'slow', color: '#34d399', emoji: '🐢', label: 'Slow-Mo' },
+  ],
+};
